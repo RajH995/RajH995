@@ -43,6 +43,8 @@ function badge({ name, color, logo }: Badge): string {
   return `<img alt="${name}" src="https://img.shields.io/badge/${label}-${color}?${query}">`;
 }
 
+const EMAIL = "rajeev_hotlani@berkeley.edu";
+
 /** Two fit side by side in GitHub's README column down to a 1200px window. */
 const DISPLAY_WIDTH = 376;
 
@@ -64,6 +66,8 @@ I study EECS, Aerospace Engineering, and Business in UC Berkeley's M.E.T. progra
 
 **[See my portfolio](https://rajh995.github.io)**, which flies a rocket through all of this as you scroll.
 
+**Email:** [${EMAIL}](mailto:${EMAIL})
+
 ## Projects
 
 <p align="center">
@@ -81,6 +85,17 @@ Cards marked "Private code" open my portfolio, where each project has a write-up
 | **STAR, Space Technologies at Berkeley** | Avionics and firmware for a student liquid rocket engine |
 | **AT² Aerospace** (2025 to 2026) | C++ flight software for a hybrid airship |
 | **NASA GeneLab** (2025) | RNA-seq analysis of plants grown in spaceflight |
+
+## Achievements
+
+| Recognition | For |
+| :-- | :-- |
+| **ASGSR Annual Conference** | Presented my NASA GeneLab spaceflight research |
+| **Student Visionary of the Year** | Leukemia & Lymphoma Society, 1 of 2,000 nationwide |
+| **U.S. Senate recognition** | Raising awareness of the Leukemia & Lymphoma Society's work |
+| **National Merit Commended Scholar** | PSAT/NMSQT performance |
+| **USMC Scholastic Excellence Award** | Academics |
+| **Henry Mayo Scholarship** | $4,000 award |
 
 ## Toolbox
 

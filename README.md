@@ -5,6 +5,8 @@ I study EECS, Aerospace Engineering, and Business in UC Berkeley's M.E.T. progra
 
 **[See my portfolio](https://rajh995.github.io)**, which flies a rocket through all of this as you scroll.
 
+**Email:** [rajeev_hotlani@berkeley.edu](mailto:rajeev_hotlani@berkeley.edu)
+
 ## Projects
 
 <p align="center">
@@ -27,6 +29,17 @@ Cards marked "Private code" open my portfolio, where each project has a write-up
 | **STAR, Space Technologies at Berkeley** | Avionics and firmware for a student liquid rocket engine |
 | **AT² Aerospace** (2025 to 2026) | C++ flight software for a hybrid airship |
 | **NASA GeneLab** (2025) | RNA-seq analysis of plants grown in spaceflight |
+
+## Achievements
+
+| Recognition | For |
+| :-- | :-- |
+| **ASGSR Annual Conference** | Presented my NASA GeneLab spaceflight research |
+| **Student Visionary of the Year** | Leukemia & Lymphoma Society, 1 of 2,000 nationwide |
+| **U.S. Senate recognition** | Raising awareness of the Leukemia & Lymphoma Society's work |
+| **National Merit Commended Scholar** | PSAT/NMSQT performance |
+| **USMC Scholastic Excellence Award** | Academics |
+| **Henry Mayo Scholarship** | $4,000 award |
 
 ## Toolbox
 
