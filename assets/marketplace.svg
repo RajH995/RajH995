@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="216" viewBox="0 0 410 216" role="img" aria-label="Sneaker Market: Sneaker marketplace built so that no sale is ever counted twice.">
+  <defs>
+    <linearGradient id="marketplace" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#701a63"/><stop offset="1" stop-color="#b5258f"/></linearGradient>
+  </defs>
+  <rect width="410" height="216" rx="14" fill="url(#marketplace)"/>
+  <g transform="translate(284 22) scale(.85)" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".6"><path d="M4 6 C40 6 44 35 80 35"/><circle cx="4" cy="6" r="3" fill="#fff"/><path d="M4 20 C40 20 44 35 80 35"/><circle cx="4" cy="20" r="3" fill="#fff"/><path d="M4 35 C40 35 44 35 80 35"/><circle cx="4" cy="35" r="3" fill="#fff"/><path d="M4 50 C40 50 44 35 80 35"/><circle cx="4" cy="50" r="3" fill="#fff"/><path d="M4 64 C40 64 44 35 80 35"/><circle cx="4" cy="64" r="3" fill="#fff"/><path d="M80 35 H102"/><circle cx="110" cy="35" r="7" fill="#fff"/></g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#fff">
+    <text x="24" y="38" font-size="12" font-weight="700" letter-spacing=".8">PAYMENTS</text>
+    <text x="24" y="78" font-size="25" font-weight="700">Sneaker Market</text>
+    <text x="24" y="112" font-size="15.5">Sneaker marketplace built so that no</text>
+    <text x="24" y="133" font-size="15.5">sale is ever counted twice.</text>
+    <text x="24" y="163" font-size="15" font-weight="700">25 simultaneous clicks, 1 sale</text>
+    <text x="24" y="194" font-size="12.5">Next.js  /  Stripe  /  MongoDB  /  Java</text>
+    <text x="386" y="194" font-size="12.5" font-weight="700" text-anchor="end">Private code</text>
+  </g>
+</svg>
