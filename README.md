@@ -8,12 +8,12 @@ I study EECS, Aerospace Engineering, and Business in UC Berkeley's M.E.T. progra
 ## Projects
 
 <p align="center">
-<a href="https://github.com/RajH995/valid-but-wrong"><img width="400" alt="Argus: Catches forged rocket telemetry that still passes every checksum. 0 false alarms across 18 clean runs." src="assets/argus.svg"></a>
-<a href="https://github.com/RajH995/RajH995.github.io"><img width="400" alt="Flight RH-28: My portfolio, flown as a rocket launch from liftoff to tower catch. One canvas, no framework." src="assets/flight.svg"></a>
-<a href="https://github.com/RajH995/NASA-Research"><img width="400" alt="Space RNA-seq: How plants rewire their genes in orbit, from NASA GeneLab data. 36 samples, 14,157 genes analyzed." src="assets/nasa.svg"></a>
-<a href="https://rajh995.github.io/#trailmatrix"><img width="400" alt="TrailMatrix: A Pacific Crest Trail app that keeps working with zero bars of signal. 5 trail sections mapped offline." src="assets/trailmatrix.svg"></a>
-<a href="https://rajh995.github.io/#star"><img width="400" alt="Hotfire Avionics: Valve encoder and Ethernet switch boards for a student liquid rocket engine. 100 Hz link, 131 firmware tests." src="assets/avionics.svg"></a>
-<a href="https://rajh995.github.io/#marketplace"><img width="400" alt="Sneaker Market: Sneaker marketplace built so that no sale is ever counted twice. 25 simultaneous clicks, 1 sale." src="assets/marketplace.svg"></a>
+<a href="https://github.com/RajH995/valid-but-wrong"><img width="376" alt="Argus: Catches forged rocket telemetry that still passes every checksum. 0 false alarms across 18 clean runs." src="assets/argus.svg"></a>
+<a href="https://github.com/RajH995/RajH995.github.io"><img width="376" alt="Flight RH-28: My portfolio, flown as a rocket launch from liftoff to tower catch. One canvas, no framework." src="assets/flight.svg"></a>
+<a href="https://github.com/RajH995/NASA-Research"><img width="376" alt="Space RNA-seq: How plants rewire their genes in orbit, from NASA GeneLab data. 36 samples, 14,157 genes analyzed." src="assets/nasa.svg"></a>
+<a href="https://rajh995.github.io/#trailmatrix"><img width="376" alt="TrailMatrix: A Pacific Crest Trail app that keeps working with zero bars of signal. 5 trail sections mapped offline." src="assets/trailmatrix.svg"></a>
+<a href="https://rajh995.github.io/#star"><img width="376" alt="Hotfire Avionics: Valve encoder and Ethernet switch boards for a student liquid rocket engine. 100 Hz link, 131 firmware tests." src="assets/avionics.svg"></a>
+<a href="https://rajh995.github.io/#marketplace"><img width="376" alt="Sneaker Market: Sneaker marketplace built so that no sale is ever counted twice. 25 simultaneous clicks, 1 sale." src="assets/marketplace.svg"></a>
 </p>
 
 Cards marked "Private code" open my portfolio, where each project has a write-up.

@@ -43,8 +43,8 @@ function badge({ name, color, logo }: Badge): string {
   return `<img alt="${name}" src="https://img.shields.io/badge/${label}-${color}?${query}">`;
 }
 
-/** Slightly under half of GitHub's README column. */
-const DISPLAY_WIDTH = 400;
+/** Two fit side by side in GitHub's README column down to a 1200px window. */
+const DISPLAY_WIDTH = 376;
 
 /** Fixed-width images sit two per row on desktop and stack on phones. */
 function card(project: Project): string {
